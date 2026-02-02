@@ -1,0 +1,62 @@
+#Calculator {
+    border: black, solid, 0.5vh;
+    border-radius: 2vh;
+    background-color: rgb(50, 50, 50);
+    display: list-item;
+    height: 100%;
+    width: 40vh;
+    align-items: center;
+    overflow: hidden;
+}
+
+#ResultOutput {
+    border: none;
+    background-color: rgb(20, 20, 20);
+    padding: 2vh;
+    width: 100%;
+    font-size: 5vh;
+    justify-content: center;
+    color: white;
+    overflow: scroll;
+}
+
+.ButtonGroup {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+}
+
+.FunctionButton {
+    height: 10vh;
+    width: 10vh;
+    border-radius: 10vh;
+    border: none;
+    font-size: 5vh;
+    gap: 2vh;
+    background-color: orange;
+}
+
+.Button {
+    height: 10vh;
+    width: 10vh;
+    border-radius: 10vh;
+    border: none;
+    font-size: 5vh;
+    gap: 2vh;
+}
+
+.Button:hover {
+    background-color: gray;
+}
+
+.Button:active {
+    background-color: darkgray;
+}
+
+.FunctionButton:hover {
+    background-color: yellow;
+}
+
+.FunctionButton:active {
+    background-color: darkorange;
+}

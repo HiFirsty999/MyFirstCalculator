@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/mainstyle.css">
+    <title>Calculator</title>
+</head>
+<body>
+    <div class="Main">
+        <div id="Calculator">
+            <input id="ResultOutput" readonly>
+            <br>
+            <div class="ButtonGroup">
+                <button class="FunctionButton" id="Add" onclick="AddInput('+')">+</button>
+                <button class="Button" id="9" onclick="AddInput('9')">9</button>
+                <button class="Button" id="8" onclick="AddInput('8')">8</button>
+                <button class="Button" id="7" onclick="AddInput('7')">7</button>
+                <button class="FunctionButton" id="Sub" onclick="AddInput('-')">-</button>
+                <button class="Button" id="6" onclick="AddInput('6')">6</button>
+                <button class="Button" id="5" onclick="AddInput('5')">5</button>
+                <button class="Button" id="4" onclick="AddInput('4')">4</button>
+                <button class="FunctionButton" id="Mul" onclick="AddInput('*')">*</button>
+                <button class="Button" id="3" onclick="AddInput('3')">3</button>
+                <button class="Button" id="2" onclick="AddInput('2')">2</button>
+                <button class="Button" id="1" onclick="AddInput('1')">1</button>
+                <button class="FunctionButton" id="Div" onclick="AddInput('/')">/</button>
+                <button class="Button" id="0" onclick="AddInput('0')">0</button>
+                <button class="Button" id="." onclick="AddInput('.')">.</button>
+                <button class="FunctionButton" id="Calculate" onclick="Calculate()">=</button>
+                <button class="FunctionButton" id="Clear" onclick="ClearInput()">C</button>
+            </div>
+        </div>
+    </div>
+    <script src="scripts/mainscript.js"></script>
+</body>
+</html>
